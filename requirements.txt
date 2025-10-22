@@ -6,4 +6,4 @@ streamlit
 torch
 transformers
 sentence-transformers
-
+python-docx
