@@ -2,3 +2,8 @@ streamlit
 transformers
 torch
 pdfplumber
+streamlit
+torch
+transformers
+sentence-transformers
+
